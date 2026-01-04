@@ -1,0 +1,5 @@
+Certificate Request:
+	Signature Algorithm: sha256WithRSAEncryption
+	Subject: CN=host
+	X509v3 extensions:
+		subjectAltName: DNS:host2.domain.lan, DNS:my-host, DNS:host, IP:10.0.0.1
